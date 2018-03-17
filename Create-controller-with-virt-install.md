@@ -1,9 +1,9 @@
-qemu-img create -f qcow2 ubuntu.qcow2 10G
+qemu-img create -f qcow2 controller.qcow2 10G
 
 virt-install \
 --name controller \
 --ram 4096 \
---disk path=/disks/ubuntu.qcow2 \
+--disk path=/disks/controller.qcow2 \
 --vcpus 1 \
 --os-type linux \
 --os-variant ubuntu16.04 \
