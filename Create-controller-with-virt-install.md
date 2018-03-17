@@ -1,3 +1,5 @@
+qemu-img create -f qcow2 ubuntu.qcow2 10G
+
 virt-install \
 --name controller \
 --ram 4096 \
