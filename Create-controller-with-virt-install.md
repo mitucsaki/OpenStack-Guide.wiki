@@ -1,9 +1,15 @@
+mkdir /iso
+mkdir /volumes
+
+wget http://ubuntu.bhs.mirrors.ovh.net/ubuntu-releases/16.04.4/ubuntu-16.04.4-server-amd64.iso
+
+cd /volumes
 qemu-img create -f qcow2 controller.qcow2 10G
 
 virt-install \
 --name controller \
 --ram 4096 \
---disk path=/disks/controller.qcow2 \
+--disk path=/volumes/controller.qcow2 \
 --vcpus 1 \
 --os-type linux \
 --os-variant ubuntu16.04 \
