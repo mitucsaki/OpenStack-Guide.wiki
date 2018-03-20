@@ -4,7 +4,7 @@ open /etc/network/interfaces and edit the following:
 
 ource /etc/network/interfaces.d/*
 
-
+```
 auto lo
 iface lo inet loopback
 
@@ -24,3 +24,4 @@ iface br0 inet static
         bridge_stp off
         bridge_fd 0
         bridge_maxwait 0
+```
