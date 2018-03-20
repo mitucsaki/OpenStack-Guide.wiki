@@ -4,11 +4,11 @@ open /etc/network/interfaces and edit the following:
 
 ource /etc/network/interfaces.d/*
 
-# The loopback network interface
+
 auto lo
 iface lo inet loopback
 
-# The primary network interface
+
 auto ens5
 iface ens5 inet dhcp
 
