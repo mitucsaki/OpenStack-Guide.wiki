@@ -2,9 +2,10 @@ On the **compute node**, we will create a bridge interface, which will allow the
 
 open /etc/network/interfaces and edit the following:
 
-ource /etc/network/interfaces.d/*
+
 
 ```
+source /etc/network/interfaces.d/*
 auto lo
 iface lo inet loopback
 
