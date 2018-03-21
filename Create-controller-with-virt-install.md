@@ -9,13 +9,13 @@ cd /volumes
 qemu-img create -f qcow2 controller.qcow2 10G
 
 virt-install \
---name controller \
+--name controller1 \
 --ram 4096 \
 --disk path=/volumes/controller.qcow2 \
 --vcpus 1 \
 --os-type linux \
 --os-variant ubuntu16.04 \
---network bridge=virbr0 \
+--network bridge=br0,model=virtio \
 --graphics none \
 --console pty,target_type=serial \
 --location /iso/ubuntu-16.04.4-server-amd64.iso \
