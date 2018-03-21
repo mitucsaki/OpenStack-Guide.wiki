@@ -1,4 +1,7 @@
-## Compute Verify
+## Controller Verify VMs
+```nova list```
+
+## Compute Verify VMs
 Verify existing VMs:
 
 ```virsh list --all```
