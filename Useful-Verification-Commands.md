@@ -1,12 +1,31 @@
-##Neutron Verify
+## Compute Verify
+Verify existing VMs:
+
+```virsh list --all```
+
+Verify existing VM interface info
+
+```virsh domiflist INTERFACENAME```
+
+Verify existing VM network info (bridge, VXLAN)
+
+```brxtl show```
+
+
+
+## Neutron Verify
 Verify existing openstack networks
+
 ```openstack network list```
 
 Verify Existing routers:
+
 ```neutron router-list```
 
 Verify existing ports/subnets on existing routers
-```neutron router-port-list __router```
+
+```neutron router-port-list ROUTERNAME```
 
 Check URL for existing VMS:
+
 ```openstack console url show provider-instance```
