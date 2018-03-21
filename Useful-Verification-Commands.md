@@ -25,6 +25,10 @@ Verify Existing routers:
 
 ```neutron router-list```
 
+Add network to existing router:
+
+```neutron router-interface-add ROUTERNAME NETWORKNAME```
+
 Verify existing ports/subnets on existing routers
 
 ```neutron router-port-list ROUTERNAME```
