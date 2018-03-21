@@ -9,7 +9,7 @@ Verify existing VM interface info
 
 Verify existing VM network info (bridge, VXLAN)
 
-```brxtl show```
+```brctl show```
 
 
 
